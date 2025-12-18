@@ -1,0 +1,12 @@
+# MacOS
+.DS_Store
+
+# Common ignores
+node_modules/
+dist/
+build/
+*.log
+
+# Extension specific (if any)
+*.zip
+*.crx

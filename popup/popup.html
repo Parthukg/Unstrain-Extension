@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unstrain</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="logo">
+        <span class="logo-icon"></span>
+        <h1>Unstrain</h1>
+      </div>
+      <p class="tagline">Protect your eyes with the 20-20-20 rule</p>
+    </header>
+
+    <main class="main">
+      <!-- Timer Display -->
+      <div class="timer-section">
+        <div class="timer-ring">
+          <svg class="timer-svg" viewBox="0 0 100 100">
+            <circle class="timer-track" cx="50" cy="50" r="45"></circle>
+            <circle class="timer-progress" id="timerProgress" cx="50" cy="50" r="45"></circle>
+          </svg>
+          <div class="timer-display">
+            <span class="timer-value" id="timerValue">20:00</span>
+            <span class="timer-label" id="timerLabel">minutes</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Status -->
+      <div class="status" id="status">
+        <span class="status-dot"></span>
+        <span class="status-text">Ready to start</span>
+      </div>
+
+      <!-- Controls -->
+      <div class="controls">
+        <button class="btn btn-primary" id="startBtn">
+          <span class="btn-icon">▶</span>
+          Start
+        </button>
+        <button class="btn btn-secondary" id="pauseBtn" disabled>
+          <span class="btn-icon">⏸</span>
+          Pause
+        </button>
+        <button class="btn btn-danger" id="stopBtn">
+          <span class="btn-icon">⏹</span>
+          Stop
+        </button>
+      </div>
+
+      <!-- Quick Stats -->
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-value" id="breaksTaken">0</span>
+          <span class="stat-label">Breaks Today</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="eyeHealth">100%</span>
+          <span class="stat-label">Eye Care Score</span>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p class="tip">💡 The 20-20-20 rule is recommended by the American Academy of Ophthalmology</p>
+      <p class="copyright">Made with ❤️ by Incognito Labs</p>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Break Time - Unstrain</title>
+    <link rel="stylesheet" href="break.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon"></span>
+                <h1>Unstrain</h1>
+            </div>
+            <p class="subtitle">Time for your eyes to rest!</p>
+        </header>
+
+        <main class="main">
+            <div class="exercise" id="exercise">
+                <div class="exercise-image">
+                    <img id="exerciseImg" src="" alt="Exercise">
+                </div>
+                <h2 id="exerciseName">Look Away</h2>
+                <p id="exerciseDesc" class="exercise-desc">Look at something 20 feet away</p>
+            </div>
+
+            <div class="steps" id="steps">
+                <ol class="steps-list">
+                    <!-- Steps will be populated by JS -->
+                </ol>
+            </div>
+
+            <div class="timer">
+                <div class="timer-circle">
+                    <svg viewBox="0 0 100 100">
+                        <circle class="timer-track" cx="50" cy="50" r="45"></circle>
+                        <circle class="timer-progress" id="timerProgress" cx="50" cy="50" r="45"></circle>
+                    </svg>
+                    <span class="timer-text" id="timerText">20</span>
+                </div>
+                <p class="timer-label">seconds remaining</p>
+            </div>
+
+            <button class="skip-btn" id="skipBtn">Skip this break</button>
+        </main>
+
+        <footer class="footer">
+            <p class="tip">Based on the 20-20-20 rule recommended by ophthalmologists</p>
+            <p class="copyright">Made with ❤️ by Parthu Labs</p>
+        </footer>
+    </div>
+
+    <script src="break.js"></script>
+</body>
+
+</html>
